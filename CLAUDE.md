@@ -63,4 +63,7 @@ If these don't exist, the skill will ask for a voice example before injecting pe
 
 All generated drafts go to `output/drafts/`. Filename convention used so far: `linkedin-post-<topic-slug>.md`.
 
-IMPORTANT: every time you write some content Make sure to use the humanizer skill in /skills/content-humanizer
+IMPORTANT: Never use em dashes (-) anywhere. Use regular dashes (-) instead.
+Talk only in business terms. Never use technical jargon.
+
+IMPORTANT: every time you write some content Make sure to use the humanizer skill in /skills/content-humanizer and the /skills/brand-voice
