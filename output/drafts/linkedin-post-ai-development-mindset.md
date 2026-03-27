@@ -1,57 +1,62 @@
 # LinkedIn Posts: AI Development Mindset
 Generated: 2026-03-27
+Humanized: 2026-03-27
 
 ---
 
-## Post 1 — The Skill Shift
+## Post 1 — The Real Learning Loop
 
-Most developers are learning AI tools.
-The best ones are unlearning how they think about building.
+Most developers learn to use AI tools.
+Few learn from the moments AI gets it wrong.
 
-The shift isn't from "code by hand" to "code with AI."
-It's from "I write the solution" to "I define the problem precisely enough that the solution becomes obvious."
+That's the gap nobody talks about.
 
-That's a fundamentally different cognitive job.
+When AI gives you a perfect answer, you get the output and move on. When it gives you a wrong one, you have to understand *why* — which means knowing the domain well enough to catch the error before it ships.
 
-Vague prompts produce vague code. Vague specs produce vague systems.
-The developers who thrive with AI are the ones who got ruthlessly clear — about inputs, outputs, edge cases, and intent — before touching a single tool.
+That's a different kind of work. Slower. More uncomfortable. More valuable.
 
-AI didn't make thinking optional. It made sloppy thinking expensive.
+The developers who improve fastest with AI aren't collecting right answers. They're interrogating the wrong ones.
 
-What's the most important skill you've had to sharpen since adding AI to your workflow?
+Build with AI. But when it fails, don't just patch and move on. Sit with it. Ask why. The wrong answers are doing more for your growth than the right ones ever will.
 
----
-
-## Post 2 — The Ownership Paradox
-
-Here's something nobody warns you about with AI development:
-
-The faster you can build, the easier it is to build something nobody asked for.
-
-When shipping took weeks, you were forced to validate. Friction was a feature.
-Now you can prototype in hours — and prototype yourself into a dead end just as fast.
-
-The AI development mindset isn't about speed.
-It's about pairing speed with discipline: ship fast, but stay anchored to the actual problem.
-
-The developers I've seen struggle aren't slow. They're fast in the wrong direction.
-
-How do you keep yourself from building the wrong thing faster with AI?
+What's the most useful wrong answer AI has given you?
 
 ---
 
-## Post 3 — The Debugging Reckoning
+## Post 2 — Context is the Skill
 
-The uncomfortable truth about building with AI:
+The weakest prompt I've ever written: "Build me a user authentication system."
 
-You can ship code you don't fully understand. And for a while, it works.
+It worked. Sort of. And it took three days to unpick what "sort of" actually meant in production.
 
-Then it doesn't.
+Everyone talks about prompt engineering. Nobody talks about context engineering — giving the model what it actually needs before it can give you something useful.
 
-And debugging code you didn't write — code you don't have a mental model for — is brutal.
+Not the what. The why.
 
-The AI development mindset means staying in the loop, not just in the output. It means reading what gets generated, questioning the assumptions baked in, and owning the architecture even when the AI wrote the implementation.
+Why you ruled out the last three approaches. What the existing codebase expects. Where the edge cases already burned you once.
 
-The people who treat AI as a vending machine will hit a wall. The ones who treat it as a junior engineer they're actively mentoring — and reviewing — will compound.
+A brilliant developer with no context will misfire. A model will too.
 
-Do you review AI-generated code as carefully as you review a teammate's PR?
+Loading the right context before you type a single word — that's the skill that compounds. Everything else is just autocomplete.
+
+What's the first thing you always drop into context before you start?
+
+---
+
+## Post 3 — Speed Without a Mental Model
+
+Three developers on my team shipped features in a day that would have taken a week two years ago.
+
+Six weeks later, two of them were stuck. One wasn't.
+
+The difference wasn't speed. It wasn't code quality either.
+
+It was whether they actually understood what they'd built. Not line-by-line — the architecture, the tradeoffs, the places that would crack under load.
+
+The one who kept moving had a rule he'd set for himself early on: if he couldn't explain a piece of AI-generated code out loud before merging it, it didn't ship.
+
+That sounds slow. It wasn't. It just looked different from building fast and hoping.
+
+AI can write your code faster than you can think. The mental model is still yours to build — and nobody's going to build it for you.
+
+What's your rule for staying on top of AI-generated code you ship?
