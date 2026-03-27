@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(json|yml|yaml|toml|md\\)$|^-.*Makefile\")",
+      "Bash(git -C /e/code/post_generator_engine log --oneline)",
+      "Bash(find /e/code/post_generator_engine -not -path */.git/* -type f -o -type d)",
+      "Bash(git -C /e/code/post_generator_engine log --all --format=\"%H %s %ai\")"
+    ]
+  }
+}
